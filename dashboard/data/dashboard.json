@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-16T02:56:24Z",
+  "generated_at": "2026-12-16T17:56:01Z",
   "build_label": "FULL_BUILD",
   "mode": "production",
   "county": "Marion County",
   "state": "IN",
   "semantic_verdict": "DEPLOY_OK",
-  "lead_total": 874,
-  "new_lead_count": 116,
+  "lead_total": 883,
+  "new_lead_count": 9,
   "enrichment_breakdown": {
-    "ENRICHED": 768,
-    "UNENRICHED": 106
+    "ENRICHED": 772,
+    "UNENRICHED": 111
   },
   "pattern_counts": {
-    "foreclosure": 12,
+    "foreclosure": 21,
     "lien": 9,
     "tax": 766,
     "transfer": 53
@@ -22,14 +22,63 @@
   },
   "stack_depth_distribution": {
     "0": 44,
-    "1": 821,
+    "1": 830,
     "2": 8,
     "3": 1
   },
   "deal_path_distribution": {
-    "wholesale": 830
+    "wholesale": 839
   },
   "records": [
+    {
+      "lead_id": "lead_parcel_MARIN-CT-026880C465E1",
+      "scored_lead_id": "processed_abf70810cde4a5ac",
+      "primary_parcel_id": "MARIN-CT-026880C465E1",
+      "display_address": "",
+      "display_owner": "WILLIAM M DAVIS, U.S. Bank Trust National Association, as Trustee of the LB-SHED Series VI Trust, Allstate Insurance Companyet al",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "owner_type": "TRUST",
+      "mailing_address": null,
+      "mailing_city": null,
+      "mailing_state": null,
+      "mailing_zip": null,
+      "property_class": null,
+      "year_built": null,
+      "enrichment_status": "ENRICHED",
+      "primary_source_urls": [
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImlCcEJTeEFaYlJIZzZWUk5sVEJZcEVCQjJJRlV2eUdqSU04c0tSNkMyZ2cxIn19"
+      ],
+      "primary_event_date": "2026-12-16",
+      "review_flags": [],
+      "is_new": true,
+      "first_seen_date": "2026-12-16"
+    },
     {
       "lead_id": "lead_parcel_MARIN-CT-1ECBE4ED2A3F",
       "scored_lead_id": "processed_ba5d3fba7235ec10",
@@ -72,11 +121,11 @@
       "year_built": null,
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImV2b3NzcXl2eEgxa1VORXlFd1VmUEczREtDWnJJRzk0TG5ZUXc1MENWdVUxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Im1GalRsaWJoWmFNbjdpN1kzdWRMQjBYbUw2MjlfQl9mLU9IeGVkUW1IODQxIn19"
       ],
       "primary_event_date": "2026-12-15",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -121,11 +170,11 @@
       "year_built": null,
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ik83b2tYSlNzLXdHcnM1TUtHdWY3ci1fRVR3Mzk2dE4zM2JxMDZrdHJuQ3MxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjJ3eVNKaDRIZU80VnRKcklabmR0TWF4UzhDSkJWdTVKRjVDOVhYMzhEUDgxIn19"
       ],
       "primary_event_date": "2026-12-14",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -172,11 +221,11 @@
       "year_built": null,
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Il9TMnlzY0JhaktXc29nQkdmTHdKVUt1MmEyV3NtOFlSSHJiWDVKUk1nYWcxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImRxV0cyYzdRcmtVdjVsWk1WQXBVSm1YSTRodDZDRUJILWs2NVBsMnBycjgxIn19"
       ],
       "primary_event_date": "2026-12-14",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -221,11 +270,11 @@
       "year_built": null,
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InlsU0lCRjcwR3BCR1EwT3FrdDBVSGo4SkMzR2hXcFU1QU5ZVnJDNjhBb3MxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImtCT3FnLUlKc25HdGdSaW1CRjBtak4yaHFxcDVXMkI2cnI2aFVINVVmZkUxIn19"
       ],
       "primary_event_date": "2026-12-14",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -270,11 +319,11 @@
       "year_built": null,
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkJUQ1ZwTDVSeVY5QXZpZktwQTNGS0ZmZmpucTNnNTZpSi1tbTlqWFVsRWMxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Iloyemg5d2VBTm11UlB3RFdWQ1VLdjZiQ1ZNQTMxR2E0MkdDX3k3OWwxWU0xIn19"
       ],
       "primary_event_date": "2026-12-14",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -321,9 +370,58 @@
       "year_built": null,
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ik5xSl9oTDludmxMLWprYV9QUVZDbmFHajA1blhzSGZObURJdzU3eldFQVkxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjdmQjhNSWhFVG1keDM1WmE4WkJvUjVvNHFEcElVUjdoeG1qbTlIT2NFbUkxIn19"
       ],
       "primary_event_date": "2026-12-14",
+      "review_flags": [],
+      "is_new": false,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "lead_id": "lead_parcel_MARIN-CT-9927933F9948",
+      "scored_lead_id": "processed_9454a41fec389ca1",
+      "primary_parcel_id": "MARIN-CT-9927933F9948",
+      "display_address": "",
+      "display_owner": "Cassidy A. Overpeck, Eric P. Overpeck, First Horizon Bank Successor by Merger to First Horizon Home Loan Corporation",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "owner_type": "ENTITY",
+      "mailing_address": null,
+      "mailing_city": null,
+      "mailing_state": null,
+      "mailing_zip": null,
+      "property_class": null,
+      "year_built": null,
+      "enrichment_status": "ENRICHED",
+      "primary_source_urls": [
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IlZhM29ZMExFeFdyQUlJeVhoRlk1THd5MkQtaE1jU0hFbUlFWmVaX01ONWMxIn19"
+      ],
+      "primary_event_date": "2026-12-15",
       "review_flags": [],
       "is_new": true,
       "first_seen_date": "2026-12-16"
@@ -370,9 +468,58 @@
       "year_built": null,
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ind2ZmNwbElyWVpJb3k1aWU4eXF5cGEyQ2Y0anY3MFFtb3d6VWpwWkRLcGMxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IlNHU1ZqQ1Z0dmFGSXNQR181OFNOcTBIOVQ3VW02Y0l3N1VNaUktakE3RjgxIn19"
       ],
       "primary_event_date": "2026-12-14",
+      "review_flags": [],
+      "is_new": false,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "lead_id": "lead_parcel_MARIN-CT-D3F7B5EDECBA",
+      "scored_lead_id": "processed_e23cf2b62b0fa25d",
+      "primary_parcel_id": "MARIN-CT-D3F7B5EDECBA",
+      "display_address": "",
+      "display_owner": "DANIELLE RENNER, JEREMY MADGA, ALL IN CREDIT UNIONet al",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "owner_type": "INDIVIDUAL",
+      "mailing_address": null,
+      "mailing_city": null,
+      "mailing_state": null,
+      "mailing_zip": null,
+      "property_class": null,
+      "year_built": null,
+      "enrichment_status": "ENRICHED",
+      "primary_source_urls": [
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Ing3bWxUTVhnYXFkRjIyZkY0VXNqX1pON3R1ZlRERzNZYmg3T3FDZUF6ODgxIn19"
+      ],
+      "primary_event_date": "2026-12-15",
       "review_flags": [],
       "is_new": true,
       "first_seen_date": "2026-12-16"
@@ -421,11 +568,11 @@
       "year_built": null,
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjN6ckpJZk90SllOSWdlb2JyNnNTbEMwQ3E4WnNOSHVUekZzRTBTZTRoNzAxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Im4temZpV093TkRMcE84cm9CMkdxdmdEZ0JtVDRCaGVDNWZnbHlkYjAzTm8xIn19"
       ],
       "primary_event_date": "2026-12-14",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -470,12 +617,61 @@
       "year_built": null,
       "enrichment_status": "ENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6Il9WY2xSOWdXYjNnejdmUE52N3VSeU5IcWFoQVNfUk41ajA4RzAxcGtQT2sxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkppVWV4Y3lJcnFncDd0SWlfUnROMEF6WWs4UzZMVWcyX1ZUMUtRbEpNS28xIn19"
       ],
       "primary_event_date": "2026-12-14",
       "review_flags": [],
       "is_new": false,
       "first_seen_date": "2026-12-15"
+    },
+    {
+      "lead_id": "lead_parcel_MARIN-CT-FB4A5ABE216B",
+      "scored_lead_id": "processed_610f2deb3d8dcfa1",
+      "primary_parcel_id": "MARIN-CT-FB4A5ABE216B",
+      "display_address": "",
+      "display_owner": "TARLOK S ATWAL, MANJIT SINGH, PARAMVIR KAURet al",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_lead_status": "APPROVED_FOR_DASHBOARD",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "owner_type": "INDIVIDUAL",
+      "mailing_address": null,
+      "mailing_city": null,
+      "mailing_state": null,
+      "mailing_zip": null,
+      "property_class": null,
+      "year_built": null,
+      "enrichment_status": "ENRICHED",
+      "primary_source_urls": [
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InVNZjlhZWdhX3d6amFwbGlOVWNIeHpVRk40S3lOaU9RdmJ1YUJzMUNoWFExIn19"
+      ],
+      "primary_event_date": "2026-12-16",
+      "review_flags": [],
+      "is_new": true,
+      "first_seen_date": "2026-12-16"
     },
     {
       "lead_id": "lead_parcel_MARIN-REC-0E1CB3BE2F21",
@@ -523,7 +719,7 @@
       ],
       "primary_event_date": "2026-12-11",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -572,7 +768,7 @@
       ],
       "primary_event_date": "2026-12-11",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -621,7 +817,7 @@
       ],
       "primary_event_date": "2026-12-11",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -670,7 +866,7 @@
       ],
       "primary_event_date": "2026-12-11",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -719,7 +915,7 @@
       ],
       "primary_event_date": "2026-12-11",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -768,7 +964,7 @@
       ],
       "primary_event_date": "2026-12-11",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -817,7 +1013,7 @@
       ],
       "primary_event_date": "2026-12-11",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -866,7 +1062,7 @@
       ],
       "primary_event_date": "2026-12-11",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -915,7 +1111,7 @@
       ],
       "primary_event_date": "2026-12-11",
       "review_flags": [],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -38314,14 +38510,14 @@
       "year_built": null,
       "enrichment_status": "UNENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImJfWjVLWkJDbnRPSi03MkVFN3RJaGhFTWZZbzBPdjVNTjRfTGpNS3pJeGsxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImtiZ3FwYktWT0x3OWc1Sk5BS0g3eXpQMGc2N0t2LTgycmJ0bjRqTXZ6OTAxIn19"
       ],
       "primary_event_date": "2026-12-14",
       "review_flags": [
         "parcel_resolution_review_required",
         "matched_lead_review_reason:known_filer_pattern match: government_entity:UNITED STATES OF AMERICA"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -38366,7 +38562,7 @@
       "year_built": null,
       "enrichment_status": "UNENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IlFlZG5ndzZ6Ql9rVmY3Z210MDh3eTl0bTVrd2lCR0tTVHFQVG9rWnotSlkxIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjNNdGY0WFJSTjctdmpEWUJyN3BkUGRsVGdMdmpKaUxwTkd3cXZiNE9kOUkxIn19"
       ],
       "primary_event_date": "2026-12-14",
       "review_flags": [
@@ -38418,9 +38614,269 @@
       "year_built": null,
       "enrichment_status": "UNENRICHED",
       "primary_source_urls": [
-        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6InNZS1JjUmdlaXRmOXVDeFpkaE82cXFRTTdGSlZZTEJlbTREUXlzNGtIU1ExIn19"
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImpDbV9FV0syOV9VcWVPZk14LTkwa0RsTGZZWHZtdHFtY2ZxSzFGXy1rUHcxIn19"
       ],
       "primary_event_date": "2026-12-14",
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:known_filer_pattern match: government_entity:STATE OF <*>"
+      ],
+      "is_new": false,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "lead_id": "lead_unresolved_49D33-2612-MF-068626",
+      "scored_lead_id": "processed_51a9429c8e6c4b91",
+      "primary_parcel_id": null,
+      "display_address": "",
+      "display_owner": "lis_pendens against unidentified party",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "owner_type": "UNKNOWN",
+      "mailing_address": null,
+      "mailing_city": null,
+      "mailing_state": null,
+      "mailing_zip": null,
+      "property_class": null,
+      "year_built": null,
+      "enrichment_status": "UNENRICHED",
+      "primary_source_urls": [
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImpuejgxcXNZVnRhc0tKbFY1YzFKM21UMW1TZ3JOT3dkblpaNVZEZk0tTDgxIn19"
+      ],
+      "primary_event_date": "2026-12-15",
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:known_filer_pattern match: government_entity:UNITED STATES OF AMERICA"
+      ],
+      "is_new": true,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "lead_id": "lead_unresolved_49D33-2612-MF-068629",
+      "scored_lead_id": "processed_e85439db5ca272e9",
+      "primary_parcel_id": null,
+      "display_address": "",
+      "display_owner": "lis_pendens against unidentified party",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "owner_type": "UNKNOWN",
+      "mailing_address": null,
+      "mailing_city": null,
+      "mailing_state": null,
+      "mailing_zip": null,
+      "property_class": null,
+      "year_built": null,
+      "enrichment_status": "UNENRICHED",
+      "primary_source_urls": [
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IjhCVmFOUHRKSl9MV21lMXl0SC1EZVh2SnN2c3lPbzZzb2dNYkl2dmhLVjAxIn19"
+      ],
+      "primary_event_date": "2026-12-15",
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:known_filer_pattern match: government_entity:STATE OF <*>"
+      ],
+      "is_new": true,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "lead_id": "lead_unresolved_49D33-2612-MF-068692",
+      "scored_lead_id": "processed_a35004f1a7987386",
+      "primary_parcel_id": null,
+      "display_address": "",
+      "display_owner": "lis_pendens against unidentified party",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "owner_type": "UNKNOWN",
+      "mailing_address": null,
+      "mailing_city": null,
+      "mailing_state": null,
+      "mailing_zip": null,
+      "property_class": null,
+      "year_built": null,
+      "enrichment_status": "UNENRICHED",
+      "primary_source_urls": [
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkVCRzB6V2VDWjluSHBOWkJMeDBVcXpMOHZHRUIyX2lzM3F4RFJNMG83bDAxIn19"
+      ],
+      "primary_event_date": "2026-12-15",
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:known_filer_pattern match: government_entity:STATE OF <*>"
+      ],
+      "is_new": true,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "lead_id": "lead_unresolved_49D33-2612-MF-068775",
+      "scored_lead_id": "processed_59fbf003603ea584",
+      "primary_parcel_id": null,
+      "display_address": "",
+      "display_owner": "lis_pendens against unidentified party",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "owner_type": "UNKNOWN",
+      "mailing_address": null,
+      "mailing_city": null,
+      "mailing_state": null,
+      "mailing_zip": null,
+      "property_class": null,
+      "year_built": null,
+      "enrichment_status": "UNENRICHED",
+      "primary_source_urls": [
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6ImFsVVAyMzV5TjE4aXU2Y0VRWldFdzVDMVB0dl9hZmxfQWF0d3lycGhGT1UxIn19"
+      ],
+      "primary_event_date": "2026-12-16",
+      "review_flags": [
+        "parcel_resolution_review_required",
+        "matched_lead_review_reason:known_filer_pattern match: government_entity:STATE OF <*>"
+      ],
+      "is_new": true,
+      "first_seen_date": "2026-12-16"
+    },
+    {
+      "lead_id": "lead_unresolved_49D33-2612-MF-068789",
+      "scored_lead_id": "processed_2713e4946affae2a",
+      "primary_parcel_id": null,
+      "display_address": "",
+      "display_owner": "lis_pendens against unidentified party",
+      "display_patterns": [
+        "foreclosure"
+      ],
+      "stack_contrib_patterns": [
+        "foreclosure"
+      ],
+      "display_pattern_set": [
+        "foreclosure"
+      ],
+      "display_attributes": [],
+      "display_deal_paths": [
+        "wholesale"
+      ],
+      "display_deal_path_details": [
+        {
+          "path": "wholesale",
+          "confidence": "moderate",
+          "rationale": "Single-signal distress; lower-conviction wholesale candidate."
+        }
+      ],
+      "display_lead_status": "REVIEW_REQUIRED",
+      "display_assessed_value": null,
+      "display_last_sale_price": null,
+      "display_last_sale_date": null,
+      "display_year_built": null,
+      "display_match_confidence": 0,
+      "stack_depth": 1,
+      "owner_type": "UNKNOWN",
+      "mailing_address": null,
+      "mailing_city": null,
+      "mailing_state": null,
+      "mailing_zip": null,
+      "property_class": null,
+      "year_built": null,
+      "enrichment_status": "UNENRICHED",
+      "primary_source_urls": [
+        "https://public.courts.in.gov/mycase/#/vw/CaseSummary/eyJ2Ijp7IkNhc2VUb2tlbiI6IkFITFVMbUlaVjlESXREV3RZX0RoOGRNaVljOURIdEowYjZ6YjZKelkxckkxIn19"
+      ],
+      "primary_event_date": "2026-12-16",
       "review_flags": [
         "parcel_resolution_review_required",
         "matched_lead_review_reason:known_filer_pattern match: government_entity:STATE OF <*>"
@@ -38620,7 +39076,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -38672,7 +39128,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -38711,7 +39167,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -38750,7 +39206,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -38802,7 +39258,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -38854,7 +39310,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -38906,7 +39362,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -38945,7 +39401,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -38997,7 +39453,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39049,7 +39505,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39101,7 +39557,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39153,7 +39609,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39192,7 +39648,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39244,7 +39700,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39283,7 +39739,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39335,7 +39791,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39374,7 +39830,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39426,7 +39882,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39478,7 +39934,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39530,7 +39986,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39582,7 +40038,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39621,7 +40077,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39660,7 +40116,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39712,7 +40168,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39764,7 +40220,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39803,7 +40259,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39842,7 +40298,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39881,7 +40337,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39920,7 +40376,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -39972,7 +40428,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40011,7 +40467,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40050,7 +40506,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40102,7 +40558,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40141,7 +40597,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40193,7 +40649,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40245,7 +40701,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40297,7 +40753,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40336,7 +40792,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40375,7 +40831,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40427,7 +40883,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40479,7 +40935,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40518,7 +40974,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40557,7 +41013,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40596,7 +41052,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40635,7 +41091,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40687,7 +41143,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40726,7 +41182,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40765,7 +41221,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40817,7 +41273,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40856,7 +41312,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40908,7 +41364,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40947,7 +41403,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -40986,7 +41442,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41025,7 +41481,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41064,7 +41520,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41103,7 +41559,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41155,7 +41611,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41194,7 +41650,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41233,7 +41689,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41272,7 +41728,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41311,7 +41767,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41350,7 +41806,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41402,7 +41858,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41441,7 +41897,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41480,7 +41936,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41519,7 +41975,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41558,7 +42014,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41597,7 +42053,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41649,7 +42105,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41701,7 +42157,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41753,7 +42209,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41805,7 +42261,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41857,7 +42313,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41909,7 +42365,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -41961,7 +42417,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42013,7 +42469,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42065,7 +42521,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42117,7 +42573,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42169,7 +42625,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42221,7 +42677,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42273,7 +42729,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42325,7 +42781,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42377,7 +42833,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42429,7 +42885,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42481,7 +42937,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42520,7 +42976,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42559,7 +43015,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42598,7 +43054,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42637,7 +43093,7 @@
         "matched_lead_review_reason:no_debtor_rule_for_doc_type",
         "no_pattern_fired"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42689,7 +43145,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42741,7 +43197,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42793,7 +43249,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42845,7 +43301,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42897,7 +43353,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -42949,7 +43405,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -43001,7 +43457,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     },
     {
@@ -43053,7 +43509,7 @@
         "parcel_resolution_review_required",
         "matched_lead_review_reason:no_debtor_rule_for_doc_type"
       ],
-      "is_new": true,
+      "is_new": false,
       "first_seen_date": "2026-12-16"
     }
   ],
